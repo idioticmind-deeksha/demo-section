@@ -1,0 +1,181 @@
+@use './assests/theme/var' as *;
+
+
+.home {
+    &_hero {
+        position: relative;
+        // background-image: url("../../../../../assets/images/banner.jpg");
+        // background-repeat: no-repeat;
+        // background-position: top center;
+        // background-size: cover;
+        &_content {
+            position: relative;
+            z-index: 1;
+            padding-top: 16rem;
+            padding-bottom: 10rem;
+            &_row {
+                align-items: center;
+                >div {
+                    @media (min-width:992px) {
+                        &:first-child {
+                            flex: 0 0 40%;
+                            width: 40%;
+                            max-width: 40%;
+                        }
+                        &:last-child {
+                            flex: 0 0 60%;
+                            width: 60%;
+                            max-width: 60%;
+                        }
+                    }
+                }
+            }
+            &_left {
+                text-align: center;
+            }
+            &_right {
+                text-align: right;
+                >p {
+                    &:not(.home_hero_content_right_des) {
+                        font-size: 4rem;
+                        font-weight: 100;
+                        color: $white;
+                        letter-spacing: -.2rem;
+                        line-height: 1.2;
+                        margin-top: -1.2rem;
+                        margin-bottom: 0;
+                    }
+                }
+                >h1 {
+                    font-size: 9rem;
+                    font-weight: 500;
+                    line-height: 1.1;
+                    background: radial-gradient(213.31% 64.58% at 52.24% 45.93%, #FFF7CD 0%, #AA6523 100%);
+                    background-clip: text;
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                    margin-bottom: 4rem;
+                    span {
+                        font-weight: 200;
+                        font-size: 7rem;
+                    }
+                }
+                &_des {
+                    font-weight: 500;
+                    color: $white;
+                    margin-bottom: 4.5rem;
+                    max-width: 90rem;
+                    margin-left: auto;
+                    // font-size: 1.6rem;
+                }
+                .cta {
+                    display: flex;
+                    align-items: center;
+                    justify-content: flex-end;
+                    margin-bottom: 5rem;
+                    button {
+                        margin-right: 1.1rem;
+                        transition: none;
+                    }
+                }
+                .common_countdown {
+                    margin-left: auto;
+                }
+            }
+        }
+        @media (max-width:1679px) {
+            &_content {
+                padding-top: 12rem;
+                padding-bottom: 8rem;
+                &_left {
+                    svg {
+                        max-width: 36rem;
+                        max-height: 36rem;
+                    }
+                }
+                &_right {
+                    &_des {
+                        margin-bottom: 2rem;
+                        max-width: 50rem;
+                    }
+                    >h1 {
+                        font-size: 7rem;
+                        margin-bottom: 2rem;
+                        span {
+                            font-size: 6rem;
+                        }
+                    }
+                    .cta {
+                        >svg {
+                            height: 4.5rem;
+                            width: 4.5rem;
+                        }
+                    }
+                }
+            }
+        }
+        @media (max-width:1279px) {
+            &_content {
+                padding-top: 12rem;
+                &_left {
+                     svg {
+                        max-width: 30rem;
+                        max-height: 30rem;
+                    }
+                }
+                &_right {
+                    >p {
+                        &:not(.home_hero_content_right_des) {
+                            font-size: 4.2rem;
+                            letter-spacing: -0.2rem;
+                        }
+                    }
+                    >h1 {
+                        font-size: 7rem;
+                    }
+                }
+            }
+        }
+        @media (max-width:991px) {
+            background-position: left top;
+            &_content {
+                padding-top: 11rem;
+                padding-bottom: 5rem;
+                &_left {
+                    padding-bottom: 3rem;
+                    svg {
+                        margin-top: 0;
+                        padding-left: 1rem;
+                        max-width: 20rem;
+                        max-height: 20rem;
+                    }
+                }
+                &_right {
+                    text-align: center;
+                    >p {
+                        &:not(.home_hero_content_right_des) {
+                            font-size: 2.4rem;
+                            letter-spacing: 0rem;
+                        }
+                    }
+                    >h1 {
+                        font-size: 4rem;
+                        span {
+                            font-size: 3rem;
+                        }
+                    }
+                    &_des {
+                        margin: 0 auto 2rem;
+                        max-width: 50rem;
+                    }
+                    .cta {
+                        justify-content: center;
+                    }
+                    .common_countdown {
+                        margin: 0 auto;
+                    }
+                }
+            }
+        }
+    }
+}

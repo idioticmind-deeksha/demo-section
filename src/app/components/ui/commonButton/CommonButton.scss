@@ -1,0 +1,118 @@
+@use "../../../assests/theme/var" as *;
+.common_btn {
+  height: 5rem;
+  border-radius: 3rem;
+  background: radial-gradient(57.54% 110.24% at 50% 2.46%, #F9EDC1 0%, #7E4A17 100%);
+  color: $black;
+  font-size: 1.8rem;
+  font-weight: 600;
+  padding: 1rem 4rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.1;
+  position: relative;
+  outline: none;
+  overflow: hidden;
+  @extend %transition;
+  &::before{
+    content: '';
+      position: absolute;
+      inset: 0;
+      padding: 1px;
+      background: linear-gradient(to bottom, #7E4917, #DEC89B);
+      -webkit-mask: 
+        linear-gradient(#fff 0 0) content-box, 
+        linear-gradient(#fff 0 0);
+      mask: 
+        linear-gradient(#fff 0 0) content-box, 
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      border-radius: 3rem;
+      pointer-events: none;
+  }
+  &::after {
+    content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.4),
+        transparent
+      );
+      transition: left 0.3s ease;
+  }
+  &:hover {
+    &::after {
+      left: 100%;
+    }
+  }
+  &_icon {
+    margin-right: .8rem;
+    svg,
+    img {
+      max-width: 3.6rem;
+      @media (max-width:991px) {
+        width: 2.4rem;
+        height: 2.4rem;
+      }
+    }
+  }
+  &.full {
+    width: 100%;
+    max-width: 100%;
+  }
+  &.secondarybtn {
+    font-weight: normal;
+    background: radial-gradient(213.31% 64.58% at 52.24% 45.93%, #FFF7CD 0%, #AA6523 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      &::before {
+        content: '';
+      position: absolute;
+      inset: 0;
+      padding: .1rem;
+      background: linear-gradient(to bottom, #7E4917, #DEC89B);
+      -webkit-mask: 
+        linear-gradient(#fff 0 0) content-box, 
+        linear-gradient(#fff 0 0);
+      mask: 
+        linear-gradient(#fff 0 0) content-box, 
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      border-radius: 3rem;
+      }
+      &:hover {
+        background: radial-gradient(213.31% 64.58% at 52.24% 45.93%, #FFF7CD 0%, #DEC89B 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      }
+  }
+
+  &.small_btn {
+    font-weight: 400;
+    height: 4.5rem;
+    min-width: 5rem;
+    padding: 1rem 2.1rem;
+  }
+  &:disabled {
+    cursor: default;
+    pointer-events: none;
+    opacity: .5;
+  } 
+  @media (max-width: 1679px) {
+    height: 4.5rem;
+    font-size: 1.4rem;
+  }
+  @media (max-width: 991px) {
+    padding: 1rem 1.5rem;
+  }
+}

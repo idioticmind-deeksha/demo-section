@@ -1,0 +1,197 @@
+@use '../../../assests/theme/var' as *;
+
+.footer {
+    background: linear-gradient(114deg, #252525 3.06%, #111 90.15%);
+    padding: 8rem 0 3rem;
+
+    .logo-col {
+        max-width: 48rem;
+
+        img {
+            margin-bottom: 3.4rem;
+        }
+
+        p {
+            color: $white;
+            margin-bottom: 2.4rem;
+        }
+
+        .social-icons {
+            display: flex;
+
+            a {
+                margin: 1.2rem 1.2rem 0 0;
+            }
+        }
+
+        @media (max-width:991px) {
+            text-align: center;
+            margin: 0 auto;
+            padding-bottom: 3em;
+
+            p {
+                margin-bottom: 1rem;
+            }
+
+            .social-icons {
+                justify-content: center;
+
+                a {
+                    margin: 1.2rem 1.2rem 0 0;
+                }
+            }
+        }
+    }
+
+    &_list {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+
+        &_item {
+            h5 {
+                background: radial-gradient(circle, #FFF7CD, #AA6523);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                margin-bottom: 2.4rem;
+                font-weight: 500;
+            }
+
+            ul {
+                list-style: none;
+                padding: 0;
+
+                li {
+                    margin-bottom: 2.1rem;
+
+                    a {
+                        color: $white;
+                        text-decoration: none;
+                        font-size: 1.8rem;
+                        font-weight: 300;
+                        word-break: break-word;
+
+                        &:hover {
+                            color: $primaryclr;
+                        }
+                    }
+                }
+            }
+
+            &:not(:last-child) {
+                ul {
+                    li {
+                        padding-right: 1rem;
+                    }
+                }
+            }
+        }
+
+        @media (max-width:1679px) {
+            &_item {
+                h5 {
+                    margin-bottom: 2rem;
+                }
+
+                ul {
+                    li {
+                        margin-bottom: 1.5rem;
+
+                        a {
+                            font-size: 1.4rem;
+                        }
+                    }
+                }
+            }
+        }
+
+        @media (max-width:767px) {
+            flex-wrap: wrap;
+
+            &_item {
+                flex: 0 0 50%;
+                max-width: 50%;
+                padding-bottom: 2rem;
+
+                h5 {
+                    margin-bottom: 1rem;
+                }
+
+                ul {
+                    li {
+                        margin-bottom: 1rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .footer-bottom {
+        & {
+            border-top: .1rem solid rgba($white, .1);
+            padding-top: 3rem;
+            margin-top: 2rem;
+            align-items: center;
+        }
+
+        .footer-bottom-links {
+            & {
+                display: flex;
+                gap: 4rem;
+                flex-wrap: wrap;
+            }
+
+            a {
+                color: $white;
+                text-decoration: none;
+                font-size: 2rem;
+                word-break: break-word;
+
+                &:hover {
+                    color: $primaryclr;
+                }
+            }
+        }
+
+        .footer-copyright {
+            color: $white;
+            text-align: right;
+
+            p {
+                margin: 0;
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width:1679px) {
+            .footer-bottom-links {
+                gap: 2rem;
+
+                a {
+                    font-size: 1.6rem;
+                }
+            }
+
+            .footer-copyright {
+                p {
+                    font-size: 1.6rem;
+                }
+            }
+        }
+
+        @media (max-width:767px) {
+            .footer-bottom-links {
+                justify-content: center;
+                gap: 1rem ;
+            }
+            .footer-copyright {
+                text-align: center;
+                padding-top: 2rem;
+            }
+        }
+    }
+
+    @media (max-width:1679px) {
+        padding: 5rem 0 3rem;
+    }
+}

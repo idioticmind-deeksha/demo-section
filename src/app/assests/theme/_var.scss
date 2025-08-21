@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+$basefont: "Montserrat", serif;
+$baseClr:#070709;
+$white: #fff;
+$black: #000;
+$black131314: #131314;
+$primaryclr:#CA9C63;
+$whiteD2D2D2: #D2D2D2;
+$textgray: #77808E;
+$textgray8E8E93: #8E8E93;
+$red: #f00;
+$borderclr:#3A3B41;
+$modalbg: #070707;
+$borderclr2:#131514;
+$scrollbarclr:#8d8d8d;
+$textclr:#6C7381;
+$gray101015: #101015;
+$inputbg: #171718;
+$greenclr:#17CF23;
+$black1C1C1C: #1C1C1C;
+
+
+
+// $secondryclr:#00DF6C;
+// $blacktext:#0C041E;
+// $borderclr2:#E2E2EF;
+// $borderclr3: #E2ED00;
+// $prefilledclr: #F7FCFA;
+// $lightgreen:#CAFFE4;
+// $greenclr:#05D205;
+// $yellowclr: #EED518;
+// $lightyellowclr: #F2FCCB;
+// $lightred: #FFE9E9;
+// $darkyellowclr:#E2AA0E;
+// $disabledclr: #E6EBE9;
+%transition {
+    transition: .3s all ease-in-out;
+}
